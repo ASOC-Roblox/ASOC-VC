@@ -107,7 +107,9 @@ module.exports = {
         try {
             let ownedGamepasses = "";
             let gamepassesToCheck = [
+                {id: 24927709, name: "Hacker"},
                 {id: 22121779, name: "Overseer"},
+                {id: 2132989412, name: "Patcher"},
                 {id: 663031922, name: "Unlock All Teams"},
                 {id: 15704882, name: "Facility Director"},
                 {id: 15704824, name: "Council Executive"},
