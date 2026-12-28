@@ -147,6 +147,7 @@ module.exports = {
             else if (targetRank === 85) nextRank = 101;
             else if (targetRank === 112) nextRank = 150;
             else if (targetRank === 154) nextRank = 200;
+            else if (targetRank === 209) nextRank = 220;
             else nextRank = targetRank + 1;
 
             if (nextRank >= executorRank) {

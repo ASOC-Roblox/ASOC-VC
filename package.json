@@ -1,7 +1,7 @@
 {
   "name": "asoc-vc",
-  "version": "1.5.27",
-  "build": "88",
+  "version": "1.5.28",
+  "build": "89",
   "description": "",
   "main": "src/index.js",
   "scripts": {

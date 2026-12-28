@@ -147,6 +147,7 @@ module.exports = {
             else if (targetRank === 101) nextRank = 85;
             else if (targetRank === 150) nextRank = 112;
             else if (targetRank === 200) nextRank = 154;
+            else if (targetRank === 220) nextRank = 209;
             else nextRank = targetRank - 1;
 
             await demote(groupInfo.id, user.id);
